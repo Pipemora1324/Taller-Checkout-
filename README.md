@@ -3,7 +3,7 @@
 Proyecto final desarrollado para la asignatura de **Electiva III Flutter**, enfocado en la implementación de interfaces de usuario dinámicas y persistencia de datos local.
 
 ## 👤 Información del Autor
-* **Nombre:** David Fernando Ramírez de la Parra
+* **Nombre:** Juan Felipe mroa revelo 
 * **Materia:** Electiva III Flutter
 * **Institución:** Universidad Cooperativa de Colombia
 * **Fecha:** Marzo 2026
@@ -39,4 +39,4 @@ Se aplicó una organización por capas para facilitar el mantenimiento:
 El sistema gestiona un archivo local llamado `payments.db`. Al confirmar una compra, los datos de la tarjeta se guardan físicamente en el dispositivo. En compras posteriores, el usuario puede consultar su historial de tarjetas directamente desde la base de datos sin necesidad de reingresar la información.
 
 ---
-© 2026 - Realizado por David Fernando Ramírez de la Parra
+© 2026 - Realizado por Juan Felipe Mora Revelo 
